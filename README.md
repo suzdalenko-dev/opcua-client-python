@@ -7,8 +7,7 @@ El proyecto consiste en desarrollar un servicio en **Python**, instalado y ejecu
 
 A partir del histórico de producción se calculan indicadores de rendimiento y **ritmos de producción (kg/hora)** para su posterior visualización en dashboards de Power BI.
 
-**Proyecto 520746.**
-
+Proyecto imaginado y desarrollado por Alexey Suzdalenko.  
 ---
 
 ## 1. Problema industrial y solución desarrollada
@@ -480,8 +479,8 @@ HEARTBEAT_FILE_NAME=head-bit.json
 
 POSTGRES_HOST=127.0.0.1
 POSTGRES_PORT=5432
-POSTGRES_DB=suz
-POSTGRES_USER=suz
+POSTGRES_DB=suz******
+POSTGRES_USER=suz*******
 POSTGRES_PASSWORD=********
 ```
 
